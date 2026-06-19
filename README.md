@@ -4,7 +4,7 @@ This repository implements an **Evolutionary Neural Architecture Search (NAS)** 
 
 ---
 
-## 🌌 Project Overview (For Everyone)
+## 🌌 Project Overview
 Imagine a satellite orbiting Earth, carrying out important science missions. If a sensor malfunctions, a battery degrades, or cosmic radiation hits the onboard computer, the satellite must detect this "anomaly" instantly to prevent permanent damage or mission failure.
 
 Usually, engineers write rigid monitoring rules or train static AI models. However, space environments are highly unpredictable. 
