@@ -1,0 +1,16 @@
+{
+  "activations": [
+    "relu",
+    "tanh"
+  ],
+  "dropouts": [
+    0.1,
+    0.3
+  ],
+  "lr": 0.0015084515574125298,
+  "neurons": [
+    32,
+    16
+  ],
+  "num_layers": 2
+}
